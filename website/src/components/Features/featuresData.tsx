@@ -121,6 +121,7 @@ export const features: Feature[] = [
     command: 'GSC: Pull (Rebase With Stash)',
     color: 'orange',
     details: {
+      media: { kind: 'video', src: '/videos/pull-rebase-demo.mp4' },
       longDescription:
         'Same safe stash-and-restore flow as Pull with Stash, but rebases onto the remote branch instead of merging — so history stays linear without ever committing your work in progress.',
       highlights: [
@@ -141,6 +142,7 @@ export const features: Feature[] = [
     command: 'GSC: Rebase (With Stash)',
     color: 'purple',
     details: {
+      media: { kind: 'video', src: '/videos/rebase-with-stash-demo.mp4' },
       longDescription:
         'Rebase onto any branch, tag, or ref you pick from the same picker used for checkout — your local changes are stashed first and restored once the rebase lands.',
       highlights: [
@@ -189,6 +191,7 @@ export const features: Feature[] = [
     tag: 'New',
     color: 'blue',
     details: {
+      media: { kind: 'video', src: '/videos/preferred-branches-demo.mp4' },
       longDescription:
         'Star the branches, tags, and remote refs you switch to most often, and they always show up first in the checkout picker — no configuration file to hand-edit.',
       highlights: [
@@ -280,6 +283,7 @@ export const features: Feature[] = [
       'Fork-friendly — the right remote is picked automatically for fetch and push, or pin one with defaultRemote.',
     color: 'blue',
     details: {
+      media: { kind: 'video', src: '/videos/multi-remote-demo.mp4' },
       longDescription:
         'Working across a fork and upstream? The extension resolves the right remote for every fetch and push automatically, or you can pin one explicitly with defaultRemote.',
       highlights: [
