@@ -165,6 +165,10 @@ export const features: Feature[] = [
     command: 'GSC: Checkout Previous Branch (With Stash)',
     color: 'purple',
     details: {
+      media: {
+        kind: 'video',
+        src: '/videos/checkout-previous-demo.mp4',
+      },
       longDescription:
         'One keystroke bounces you between your current branch and the previous one, with the same stash mode handling every other checkout command uses.',
       highlights: [
