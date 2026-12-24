@@ -209,6 +209,10 @@ export const features: Feature[] = [
     tag: 'New',
     color: 'green',
     details: {
+      media: {
+        kind: 'video',
+        src: '/videos/delete-merged-branches-demo.mp4',
+      },
       longDescription:
         'Clear out stale local branches in one pass — the picker groups branches that are already merged separately from ones whose upstream disappeared, so you always know why a branch is on the list.',
       highlights: [
@@ -362,6 +366,10 @@ export const features: Feature[] = [
     command: 'GSC: Open Worktree Dev Terminal...',
     color: 'blue',
     details: {
+      media: {
+        kind: 'video',
+        src: '/videos/worktree-terminal-demo.mp4',
+      },
       longDescription:
         'Pick a project, choose a worktree, and get a shell already sitting in the right directory — no cd, no hunting through folders.',
       highlights: [
@@ -380,6 +388,10 @@ export const features: Feature[] = [
     command: 'GSC: Create Tag from Template...',
     color: 'blue',
     details: {
+      media: {
+        kind: 'video',
+        src: '/videos/tag-template-demo.mp4',
+      },
       longDescription:
         'Build version tags from reusable, named templates — pull tokens from package.json or a branch-name regex, auto-increment to dodge collisions, and preview the result before creating anything. Configure several and pick one at creation time.',
       highlights: [
@@ -405,6 +417,10 @@ export const features: Feature[] = [
     command: 'GSC: Create Branch from Template...',
     color: 'green',
     details: {
+      media: {
+        kind: 'video',
+        src: '/videos/branch-template-demo.mp4',
+      },
       longDescription:
         'Generate a branch name from named templates populated by a Jira ticket\'s key and title, package.json values, a branch-name regex, or a custom script — then preview it before creating anything. Configure several and pick one at creation time.',
       highlights: [
@@ -430,6 +446,10 @@ export const features: Feature[] = [
     command: 'GSC: Preview Branch/Tag Template...',
     color: 'blue',
     details: {
+      media: {
+        kind: 'video',
+        src: '/videos/template-preview-demo.mp4',
+      },
       longDescription:
         'See exactly what a branch or tag template resolves to before it touches your repo — every resolver runs against your current context, and the output is shown for review only.',
       highlights: [
@@ -449,6 +469,10 @@ export const features: Feature[] = [
     command: 'GSC: Move to New Worktree...',
     color: 'green',
     details: {
+      media: {
+        kind: 'video',
+        src: '/videos/worktree-workflows-demo.mp4',
+      },
       longDescription:
         'A full toolkit for working across worktrees: spin up a new one and carry your WIP with it, copy staged or WIP changes between worktrees on demand, move WIP back to where you started, and clear out several worktrees at once.',
       highlights: [
@@ -478,6 +502,10 @@ export const features: Feature[] = [
     tag: 'New',
     color: 'purple',
     details: {
+      media: {
+        kind: 'video',
+        src: '/videos/worktrees-explorer-demo.mp4',
+      },
       longDescription:
         'A dedicated view in the activity bar lists every worktree across your open repositories, with live status badges and one-click actions for the things you do most.',
       highlights: [
@@ -496,6 +524,10 @@ export const features: Feature[] = [
     tag: 'New',
     color: 'orange',
     details: {
+      media: {
+        kind: 'video',
+        src: '/videos/worktree-setup-hooks-demo.mp4',
+      },
       longDescription:
         'Every new worktree can run a setup step automatically — copying over untracked config files and running whatever install or bootstrap command your project needs, so you\'re never left staring at a half-configured checkout.',
       highlights: [
@@ -519,6 +551,10 @@ export const features: Feature[] = [
       'Before switching branches, the extension detects which files would conflict with your stash. No more surprise merge disasters mid-checkout.',
     color: 'green',
     details: {
+      media: {
+        kind: 'video',
+        src: '/videos/conflict-prediction-demo.mp4',
+      },
       longDescription:
         'Before any checkout carries your stash across, the extension checks which files would actually conflict — so you find out before the switch, not in the middle of it.',
       highlights: [
@@ -537,6 +573,10 @@ export const features: Feature[] = [
     tag: 'New',
     color: 'green',
     details: {
+      media: {
+        kind: 'video',
+        src: '/videos/stash-rescue-demo.mp4',
+      },
       longDescription:
         'If restoring an auto-stash ever conflicts, you get clear reporting on exactly what clashed and a guided set of actions to resolve or recover — never a raw Git error to decode on your own.',
       highlights: [
@@ -557,6 +597,10 @@ export const features: Feature[] = [
     tag: 'New',
     color: 'green',
     details: {
+      media: {
+        kind: 'video',
+        src: '/videos/auto-stash-manager-demo.mp4',
+      },
       longDescription:
         'Every auto-stash the extension creates is inspectable and recoverable — see the branch it came from, its age, file count, and a diff preview, then Apply, Pop, or Drop it with a single click.',
       highlights: [
